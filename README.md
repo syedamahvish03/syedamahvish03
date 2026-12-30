@@ -1,6 +1,6 @@
 # Hi, I'm Syeda Mahvish 👋
 
-### Full-Stack Developer | AI & Web Development Enthusiast
+### Full-Stack Developer | Web Development E
 
 I’m passionate about building practical, user-friendly applications and exploring how technology can solve real-world problems. I enjoy developing across the frontend and backend while continuously improving my skills.
 
@@ -46,7 +46,7 @@ I’m passionate about building practical, user-friendly applications and explor
       <h3>📊 DEMANDIQ</h3>
       <p>A project I have worked on and am particularly proud of. Explore the repository to learn more about its functionality and implementation.</p>
       <p><strong>Tech:</strong> Add the technologies used in DEMANDIQ.</p>
-      <a href="YOUR_DEMANDIQ_REPOSITORY_URL">View Repository →</a>
+      <a href=https://github.com/syedamahvish03/DemandIQ>View Repository →</a>
     </td>
   </tr>
 </table>
